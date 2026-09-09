@@ -158,9 +158,9 @@
     "tag": "图片 / 压缩",
     "version": "v2.0",
     "icon": "assets/images/05-icon-20260809043131-obc12.ico",
-    "preview": "assets/images/05-preview-1-20260809043155-yct4z.png",
+    "preview": "assets/images/07-preview-1-20260909054606-agvf8.jpg",
     "previewImages": [
-      "assets/images/05-preview-1-20260809043155-yct4z.png"
+      "assets/images/07-preview-1-20260909054606-agvf8.jpg"
     ],
     "desc": "1.下载密码：ai123",
     "steps": [
@@ -173,7 +173,36 @@
     "links": [
       {
         "label": "下载链接 1",
-        "url": "https://pan.baidu.com/s/1qVKkScJoG4F3oHCsekLEmQ?pwd=1234"
+        "url": "https://pan.baidu.com/s/1PjXIccd4Yhjqb1fwE3otHA?pwd=1234"
+      },
+      {
+        "label": "抖音教程地址：",
+        "url": "https://v.douyin.com/_7RgQe_DD2k/"
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "name": "PyCharm2exe_uac",
+    "tag": "py打包 /打包 exe",
+    "version": "v2.0",
+    "icon": "assets/images/07-icon-20260909054436-1tkjy.png",
+    "preview": "assets/images/07-preview-1-20260909054606-agvf8.jpg",
+    "previewImages": [
+      "assets/images/07-preview-1-20260909054606-agvf8.jpg"
+    ],
+    "desc": "1.下载密码：ai123",
+    "steps": [
+      "1、用的是你本地的pyhon环境",
+      "2、py文件在本地可以正常运行",
+      "3、选择你可以运行的环境进行打包"
+    ],
+    "password": "ai123",
+    "url": "https://pan.baidu.com/s/1PjXIccd4Yhjqb1fwE3otHA?pwd=1234",
+    "links": [
+      {
+        "label": "下载链接 1",
+        "url": "https://pan.baidu.com/s/1PjXIccd4Yhjqb1fwE3otHA?pwd=1234"
       },
       {
         "label": "抖音教程地址：",
